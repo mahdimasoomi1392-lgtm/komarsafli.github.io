@@ -13,37 +13,30 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:Tahoma,Arial,sans-serif;background:#f4f8f5;color:#24352b;line-height:2}
-
 header{background:#174b35;color:white;padding:22px 15px;text-align:center}
 header h1{font-size:27px;margin-bottom:5px}
 header p{color:#d5eadb;font-size:14px}
-
 nav{background:#103b29;display:flex;justify-content:center;flex-wrap:wrap;gap:8px;padding:12px 8px;position:sticky;top:0;z-index:10}
 nav a{color:white;text-decoration:none;padding:7px 12px;border-radius:7px;font-size:13px}
 nav a:hover{background:#2d704e}
-
 .hero{min-height:300px;background:linear-gradient(135deg,#174b35,#47875c);color:white;display:flex;align-items:center;justify-content:center;text-align:center;padding:35px 18px}
 .hero h2{font-size:29px;margin-bottom:12px}
 .hero p{max-width:650px;margin:auto;color:#e5f3e9}
-
 .container{width:92%;max-width:1000px;margin:28px auto}
 .section{background:white;padding:23px;margin-bottom:22px;border-radius:14px;box-shadow:0 3px 14px rgba(0,0,0,.06)}
 .section h2{color:#174b35;font-size:21px;margin-bottom:13px;border-right:4px solid #4b9b69;padding-right:10px}
 .section p{font-size:15px;color:#46564b}
 
-/* تبلیغات خدمات بانکی */
+/* خدمات بانکی */
 .ad-section{background:linear-gradient(145deg,#fff,#edf7ef);border:1px solid #d8e9dc;border-radius:17px;padding:16px;margin-bottom:24px;box-shadow:0 5px 22px rgba(23,75,53,.10);overflow:hidden}
 .ad-label{display:inline-block;background:#174b35;color:white;padding:4px 13px;border-radius:20px;font-size:11px;margin-bottom:12px}
 .ad-heading{color:#174b35;font-size:21px;font-weight:bold;margin-bottom:8px}
 .ad-description{color:#52675a;font-size:14px;line-height:2.2;margin-bottom:15px}
-
 .ad-banner{display:block;width:100%;border-radius:13px;overflow:hidden;background:#e9f0e9;border:1px solid #dce9de}
 .ad-banner img{width:100%;height:auto;display:block;object-fit:contain}
-
 .ad-features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:17px 0}
 .ad-feature{background:white;border:1px solid #e2ece4;border-radius:10px;padding:10px;font-size:13px;color:#31523d}
 .ad-feature span{color:#279353;font-weight:bold;margin-left:5px}
-
 .ad-contact{background:#174b35;color:white;padding:18px;border-radius:13px;text-align:center}
 .ad-contact h3{font-size:17px;margin-bottom:8px}
 .ad-contact p{color:#e1f1e5;font-size:13px;margin-bottom:10px}
@@ -53,11 +46,10 @@ nav a:hover{background:#2d704e}
 .ad-address{font-size:12px;margin-top:12px;color:#e1f1e5}
 .ad-note{font-size:11px;color:#718277;text-align:center;margin-top:10px}
 
-/* گالری تصاویر */
+/* گالری */
 .categories{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
 .category-btn{border:1px solid #174b35;background:white;color:#174b35;padding:8px 14px;border-radius:20px;font-family:inherit;cursor:pointer;font-size:13px}
 .category-btn.active,.category-btn:hover{background:#174b35;color:white}
-
 .gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin-top:15px}
 .gallery-item{display:block;overflow:hidden;border-radius:11px;background:#e8eee9;text-decoration:none}
 .gallery-item img{width:100%;height:190px;object-fit:cover;display:block;transition:transform .3s}
@@ -76,7 +68,6 @@ nav a:hover{background:#2d704e}
 .article-card h3{color:#174b35;font-size:17px;margin-bottom:5px}
 .article-card p{font-size:13px;color:#64746a}
 .read-more{display:inline-block;color:#28764b;margin-top:8px;font-size:13px}
-
 .article-page{display:none}
 .article-page.active{display:block}
 .home-page.hidden{display:none}
@@ -86,31 +77,46 @@ nav a:hover{background:#2d704e}
 .back-button{display:inline-block;background:#174b35;color:white;text-decoration:none;padding:9px 18px;border-radius:8px;font-size:14px;margin-bottom:15px}
 .back-button:hover{background:#286746}
 .article-meta{font-size:12px;color:#849188;margin:8px 0 15px}
-
 .news-item{padding:12px 0;border-bottom:1px solid #e8eee9}
 footer{background:#103b29;color:white;text-align:center;padding:22px 12px;font-size:13px;margin-top:35px}
 
-@media(max-width:700px){
-.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
-.gallery-item img{height:160px}
-}
-@media(max-width:480px){
-header h1{font-size:23px}
-.hero h2{font-size:23px}
-.section{padding:17px}
-.ad-heading{font-size:18px}
-.ad-features{grid-template-columns:1fr}
-.ad-phone{font-size:18px}
-}
-@media(max-width:380px){
-.gallery{grid-template-columns:1fr}
-.gallery-item img{height:210px}
-}
+/* VIP */
+.vip-section{margin:24px 0;background:linear-gradient(135deg,#174b35,#0d3022);color:white;border-radius:17px;padding:27px 18px;text-align:center;box-shadow:0 5px 22px rgba(23,75,53,.13)}
+.vip-crown{font-size:38px}
+.vip-tag{display:inline-block;color:#f2d98c;border:1px solid rgba(242,217,140,.55);border-radius:30px;padding:2px 13px;font-size:11px;margin:8px 0}
+.vip-section h2{font-size:22px;margin:5px 0;color:white}
+.vip-soon{font-size:27px;font-weight:bold;color:#f2d98c;margin:8px 0}
+.vip-section p:last-child{font-size:13px;color:#e0eee4}
+
+/* KOMAR AI */
+#komarAiLauncher{position:fixed;left:18px;bottom:18px;z-index:1000;border:0;border-radius:50px;background:#174b35;color:white;padding:13px 18px;font-family:inherit;font-size:14px;font-weight:bold;box-shadow:0 5px 20px #0003;cursor:pointer}
+#komarAiPanel{position:fixed;left:16px;bottom:78px;width:min(370px,calc(100vw - 32px));height:min(540px,calc(100vh - 110px));z-index:1001;background:#fff;border:1px solid #dce9de;border-radius:17px;box-shadow:0 12px 40px #0003;display:none;overflow:hidden;flex-direction:column}
+#komarAiPanel.open{display:flex}
+.komar-head{background:#174b35;color:white;padding:13px 15px;display:flex;align-items:center;justify-content:space-between}
+.komar-head strong{font-size:15px}
+.komar-head small{display:block;color:#d5eadb;font-size:11px}
+.komar-close{border:0;background:transparent;color:white;font-size:25px;cursor:pointer;padding:0 5px}
+.komar-controls{padding:9px 12px;background:#f4f8f5;border-bottom:1px solid #e5eee7;display:flex;gap:8px;align-items:center}
+.komar-controls label{font-size:11px;color:#53675a}
+.komar-controls select{flex:1;min-width:0;border:1px solid #d5e3d8;border-radius:8px;padding:7px;background:white;font-family:inherit;color:#174b35}
+#komarMessages{padding:13px;overflow-y:auto;flex:1;background:#fbfdfb}
+.komar-msg{max-width:88%;padding:9px 11px;border-radius:12px;margin:0 0 10px;font-size:13px;line-height:1.9;white-space:pre-wrap;overflow-wrap:anywhere}
+.komar-msg.bot{background:#edf5ef;color:#294a35;margin-left:auto;border-bottom-right-radius:3px}
+.komar-msg.user{background:#174b35;color:white;margin-right:auto;border-bottom-left-radius:3px}
+.komar-msg.error{background:#fff1f0;color:#9b3029;margin-left:auto}
+.komar-input-area{display:flex;gap:7px;padding:10px;border-top:1px solid #e5eee7;background:white}
+#komarInput{flex:1;min-width:0;resize:none;height:43px;max-height:90px;border:1px solid #d5e3d8;border-radius:10px;padding:9px;font-family:inherit;font-size:13px;outline:none}
+#komarSend{border:0;border-radius:10px;background:#174b35;color:white;padding:0 15px;font-family:inherit;cursor:pointer}
+#komarSend:disabled{opacity:.55;cursor:not-allowed}
+.komar-footnote{font-size:10px;color:#829087;text-align:center;padding:4px 8px 8px;background:white}
+
+@media(max-width:700px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-item img{height:160px}}
+@media(max-width:480px){header h1{font-size:23px}.hero h2{font-size:23px}.section{padding:17px}.ad-heading{font-size:18px}.ad-features{grid-template-columns:1fr}.ad-phone{font-size:18px}}
+@media(max-width:380px){.gallery{grid-template-columns:1fr}.gallery-item img{height:210px}}
 </style>
 </head>
 
 <body>
-
 <header>
 <h1>روستای کمارسفلی</h1>
 <p>طبیعت، فرهنگ و زندگی روستایی</p>
@@ -124,10 +130,10 @@ header h1{font-size:23px}
 <a href="#culture">فرهنگ</a>
 <a href="#news">اخبار</a>
 <a href="#postbank">خدمات بانکی</a>
+<a href="#vip">👑 بخش VIP</a>
 </nav>
 
 <div class="home-page" id="homePage">
-
 <section class="hero" id="home">
 <div>
 <h2>به کمارسفلی خوش آمدید</h2>
@@ -137,67 +143,37 @@ header h1{font-size:23px}
 
 <main class="container">
 
-<!-- تبلیغات پست بانک -->
-
 <section class="ad-section" id="postbank">
-
 <span class="ad-label">معرفی خدمات بانکی</span>
-
-<h2 class="ad-heading">
-خدمات بانکی کمارسفلی؛ همراه شما در امور بانکی
-</h2>
-
-<p class="ad-description">
-برای آشنایی با خدمات باجه خدمات بانکی کمارسفلی و دریافت راهنمایی درباره افتتاح حساب آنلاین و مراحل ثبت‌نام غیرحضوری می‌توانید با شماره تماس درج‌شده ارتباط بگیرید. همچنین امکان مراجعه حضوری برای دریافت راهنمایی وجود دارد.
-</p>
-
+<h2 class="ad-heading">خدمات بانکی کمارسفلی؛ همراه شما در امور بانکی</h2>
+<p class="ad-description">برای آشنایی با خدمات باجه خدمات بانکی کمارسفلی و دریافت راهنمایی درباره افتتاح حساب آنلاین و مراحل ثبت‌نام غیرحضوری می‌توانید با شماره تماس درج‌شده ارتباط بگیرید. همچنین امکان مراجعه حضوری برای دریافت راهنمایی وجود دارد.</p>
 <a class="ad-banner" href="./postbank-kamarsafli.png" target="_blank" rel="noopener noreferrer">
 <img src="./postbank-kamarsafli.png" alt="بنر آموزش افتتاح حساب آنلاین پست بانک ایران" loading="lazy">
 </a>
-
 <div class="ad-features">
 <div class="ad-feature"><span>✓</span> آموزش افتتاح حساب آنلاین</div>
 <div class="ad-feature"><span>✓</span> راهنمایی ثبت‌نام غیرحضوری</div>
 <div class="ad-feature"><span>✓</span> امکان مراجعه حضوری</div>
 <div class="ad-feature"><span>✓</span> پاسخ‌گویی و راهنمایی تلفنی</div>
 </div>
-
 <div class="ad-contact">
 <h3>برای دریافت راهنمایی تماس بگیرید</h3>
 <p>از طریق تماس تلفنی با باجه خدمات بانکی کمارسفلی در ارتباط باشید.</p>
-
 <a class="ad-phone" href="tel:09147343374">۰۹۱۴۷۳۴۳۳۷۴</a>
-
-<div class="ad-social">
-<span>بله</span>
-<span>ایتا</span>
-<span>روبیکا</span>
+<div class="ad-social"><span>بله</span><span>ایتا</span><span>روبیکا</span></div>
+<div class="ad-address">آدرس مراجعه حضوری: روستای کمارسفلی<br>باجه خدمات بانکی کمارسفلی | کد ۵۵۷۲۲</div>
 </div>
-
-<div class="ad-address">
-آدرس مراجعه حضوری: روستای کمارسفلی
-<br>
-باجه خدمات بانکی کمارسفلی | کد ۵۵۷۲۲
-</div>
-</div>
-
-<p class="ad-note">
-برای اطلاع از شرایط، مدارک موردنیاز و جزئیات خدمات، پیش از مراجعه با باجه تماس بگیرید.
-</p>
-
+<p class="ad-note">برای اطلاع از شرایط، مدارک موردنیاز و جزئیات خدمات، پیش از مراجعه با باجه تماس بگیرید.</p>
 </section>
 
 <section class="section" id="about">
 <h2>درباره روستای کمارسفلی</h2>
-<p>
-کمارسفلی یکی از روستاهای منطقه است که طبیعت و زندگی روستایی بخشی از زیبایی‌های آن را تشکیل می‌دهد. در این وب‌سایت تلاش می‌کنیم تصاویر، اطلاعات و خبرهای مربوط به روستا را گردآوری کنیم.
-</p>
+<p>کمارسفلی یکی از روستاهای منطقه است که طبیعت و زندگی روستایی بخشی از زیبایی‌های آن را تشکیل می‌دهد. در این وب‌سایت تلاش می‌کنیم تصاویر، اطلاعات و خبرهای مربوط به روستا را گردآوری کنیم.</p>
 </section>
 
 <section class="section" id="articles">
 <h2>مقالات و مطالب روستا</h2>
 <p>در این بخش می‌توانید مطالب و مقاله‌های مربوط به کمارسفلی را بخوانید.</p>
-
 <div style="margin-top:18px">
 <a class="article-card" href="#article-intro">
 <img src="./Screenshot_۲۰۲۶۱۱۰۸-۲۰۰۰۲۶.png" alt="روستای کمارسفلی" loading="lazy">
@@ -213,14 +189,12 @@ header h1{font-size:23px}
 <section class="section" id="nature">
 <h2>گالری تصاویر روستای کمارسفلی</h2>
 <p>تصاویر زیبای روستا را مشاهده کنید. برای دیدن عکس در اندازه اصلی روی آن بزنید.</p>
-
 <div class="categories">
 <button class="category-btn active" data-category="all">همه تصاویر</button>
 <button class="category-btn" data-category="nature">طبیعت</button>
 <button class="category-btn" data-category="village">روستا</button>
 <button class="category-btn" data-category="other">سایر تصاویر</button>
 </div>
-
 <div class="gallery" id="gallery"></div>
 <p class="gallery-info" id="galleryInfo"></p>
 <p class="empty-message" id="emptyMessage">هنوز عکسی در این دسته‌بندی وجود ندارد.</p>
@@ -234,26 +208,26 @@ header h1{font-size:23px}
 
 <section class="section" id="news">
 <h2>اخبار و اطلاعیه‌ها</h2>
-<div class="news-item">
-<p>به‌زودی خبرها و اطلاعیه‌های مربوط به روستای کمارسفلی در این قسمت منتشر خواهند شد.</p>
-</div>
+<div class="news-item"><p>به‌زودی خبرها و اطلاعیه‌های مربوط به روستای کمارسفلی در این قسمت منتشر خواهند شد.</p></div>
+</section>
+
+<section class="vip-section" id="vip">
+<div class="vip-crown">👑</div>
+<span class="vip-tag">KOMARSAFLI VIP</span>
+<h2>بخش ویژه کمارسفلی</h2>
+<div class="vip-soon">بزودی...</div>
+<p>امکانات ویژه و خدمات اختصاصی کمارسفلی به‌زودی در این بخش قرار می‌گیرند.</p>
 </section>
 
 </main>
 </div>
 
-<!-- صفحه مقاله -->
-
 <main class="container article-page" id="articlePage">
 <section class="section">
-
 <a href="#articles" class="back-button">← بازگشت به صفحه اصلی</a>
-
 <h2>معرفی روستای کمارسفلی</h2>
 <p class="article-meta">دسته‌بندی: معرفی روستا | زمان مطالعه: ۱ دقیقه</p>
-
 <img class="article-cover" src="./Screenshot_۲۰۲۶۱۱۰۸-۲۰۰۰۲۶.png" alt="تصویر روستای کمارسفلی">
-
 <div class="article-text">
 <p>روستای کمارسفلی یکی از روستاهای شهرستان جلفا در استان آذربایجان شرقی است. این روستا در بخش سیه‌رود و دهستان دیزمار غربی قرار دارد.</p>
 <p>کمارسفلی با طبیعت زیبا، چشم‌اندازهای دل‌نشین و فضای آرام روستایی، بخشی از زیبایی‌های منطقه جلفا را به نمایش می‌گذارد.</p>
@@ -261,7 +235,6 @@ header h1{font-size:23px}
 <p>در این وب‌سایت تلاش می‌کنیم با انتشار تصاویر، مطالب و اطلاعات گوناگون، کمارسفلی را بیشتر معرفی کنیم و زیبایی‌ها و ویژگی‌های آن را به دیگران نشان دهیم.</p>
 <p><strong>کمارسفلی؛ سرزمینی از طبیعت، خاطره و زندگی.</strong></p>
 </div>
-
 <a href="#articles" class="back-button">← بازگشت به صفحه اصلی</a>
 </section>
 </main>
@@ -271,7 +244,36 @@ header h1{font-size:23px}
 <p>ساخته‌شده با علاقه به روستا ❤️</p>
 </footer>
 
+<!-- KOMAR AI -->
+<button id="komarAiLauncher" type="button">🤖 KOMAR AI</button>
+
+<section id="komarAiPanel">
+<div class="komar-head">
+<div><strong>🤖 KOMAR AI</strong><small>دستیار هوشمند کمارسفلی</small></div>
+<button class="komar-close" id="komarClose" type="button">×</button>
+</div>
+
+<div class="komar-controls">
+<label for="komarModel">مدل:</label>
+<select id="komarModel">
+<option value="flash">Gemini Flash</option>
+<option value="pro">Gemini Pro</option>
+</select>
+</div>
+
+<div id="komarMessages" aria-live="polite">
+<div class="komar-msg bot">سلام! من KOMAR AI هستم. چطور می‌توانم درباره کمارسفلی یا موضوعات دیگر کمکت کنم؟</div>
+</div>
+
+<form class="komar-input-area" id="komarForm">
+<textarea id="komarInput" placeholder="پیامت را بنویس..." rows="1" required></textarea>
+<button id="komarSend" type="submit">ارسال</button>
+</form>
+<div class="komar-footnote">برای پاسخ واقعی، اتصال امن سرور API لازم است.</div>
+</section>
+
 <script>
+/* گالری تصاویر */
 const photos=[
 {src:"Screenshot_۲۰۲۶۱۱۰۸-۲۰۰۰۲۶.png",title:"تصویر روستای کمارسفلی",category:"village"},
 {src:"IMG_۲۰۲۶۰۴۱۷_۱۷۰۵۱۹.jpg",title:"طبیعت روستا",category:"nature"},
@@ -285,7 +287,6 @@ const loadMore=document.getElementById("loadMore");
 const galleryInfo=document.getElementById("galleryInfo");
 const emptyMessage=document.getElementById("emptyMessage");
 const categoryButtons=document.querySelectorAll(".category-btn");
-
 const photosPerPage=12;
 let currentCategory="all";
 let visibleCount=photosPerPage;
@@ -293,48 +294,35 @@ let visibleCount=photosPerPage;
 function toPersianNumbers(value){
 return String(value).replace(/[0-9]/g,n=>"۰۱۲۳۴۵۶۷۸۹"[Number(n)]);
 }
-
 function getFilteredPhotos(){
-return currentCategory==="all"
-?photos
-:photos.filter(photo=>photo.category===currentCategory);
+return currentCategory==="all"?photos:photos.filter(photo=>photo.category===currentCategory);
 }
-
 function renderGallery(){
 const filteredPhotos=getFilteredPhotos();
 const visiblePhotos=filteredPhotos.slice(0,visibleCount);
 gallery.innerHTML="";
-
 visiblePhotos.forEach(photo=>{
 const link=document.createElement("a");
 link.className="gallery-item";
 link.href="./"+photo.src;
 link.target="_blank";
 link.rel="noopener noreferrer";
-
 const img=document.createElement("img");
 img.src="./"+photo.src;
 img.alt=photo.title;
 img.loading="lazy";
 img.decoding="async";
-
 const title=document.createElement("span");
 title.className="photo-title";
 title.textContent=photo.title;
-
 link.appendChild(img);
 link.appendChild(title);
 gallery.appendChild(link);
 });
-
-galleryInfo.textContent=
-"نمایش "+toPersianNumbers(visiblePhotos.length)+
-" عکس از "+toPersianNumbers(filteredPhotos.length)+" عکس";
-
+galleryInfo.textContent="نمایش "+toPersianNumbers(visiblePhotos.length)+" عکس از "+toPersianNumbers(filteredPhotos.length)+" عکس";
 emptyMessage.style.display=filteredPhotos.length===0?"block":"none";
 loadMore.disabled=visibleCount>=filteredPhotos.length;
 }
-
 categoryButtons.forEach(button=>{
 button.addEventListener("click",()=>{
 categoryButtons.forEach(item=>item.classList.remove("active"));
@@ -344,15 +332,14 @@ visibleCount=photosPerPage;
 renderGallery();
 });
 });
-
 loadMore.addEventListener("click",()=>{
 visibleCount+=photosPerPage;
 renderGallery();
 });
 
+/* صفحه مقاله */
 const homePage=document.getElementById("homePage");
 const articlePage=document.getElementById("articlePage");
-
 function changePage(){
 if(location.hash==="#article-intro"){
 homePage.classList.add("hidden");
@@ -363,11 +350,88 @@ homePage.classList.remove("hidden");
 articlePage.classList.remove("active");
 }
 }
-
 window.addEventListener("hashchange",changePage);
 renderGallery();
 changePage();
-</script>
 
+/* =========================================
+   KOMAR AI - تنظیمات اتصال API
+   آدرس سرور امن را اینجا قرار بده.
+   کلید واقعی Gemini را در HTML نگذار.
+========================================= */
+const KOMAR_API_ENDPOINT="AQ.Ab8RN6KGg9V8AHm9ChYnPcd8NiRA9uG5U3798C1YkH8n10Ckbw";
+
+/* پنجره چت */
+const aiLauncher=document.getElementById("komarAiLauncher");
+const aiPanel=document.getElementById("komarAiPanel");
+const aiClose=document.getElementById("komarClose");
+const aiForm=document.getElementById("komarForm");
+const aiInput=document.getElementById("komarInput");
+const aiSend=document.getElementById("komarSend");
+const aiMessages=document.getElementById("komarMessages");
+const aiModel=document.getElementById("komarModel");
+
+aiLauncher.addEventListener("click",()=>{
+aiPanel.classList.toggle("open");
+if(aiPanel.classList.contains("open"))aiInput.focus();
+});
+aiClose.addEventListener("click",()=>aiPanel.classList.remove("open"));
+
+function addKomarMessage(text,type){
+const message=document.createElement("div");
+message.className="komar-msg "+type;
+message.textContent=text;
+aiMessages.appendChild(message);
+aiMessages.scrollTop=aiMessages.scrollHeight;
+return message;
+}
+
+aiForm.addEventListener("submit",async(event)=>{
+event.preventDefault();
+const message=aiInput.value.trim();
+if(!message)return;
+
+addKomarMessage(message,"user");
+aiInput.value="";
+aiSend.disabled=true;
+aiSend.textContent="...";
+const waiting=addKomarMessage("در حال دریافت پاسخ...","bot");
+
+try{
+const response=await fetch(KOMAR_API_ENDPOINT,{
+method:"POST",
+headers:{"Content-Type":"application/json"},
+body:JSON.stringify({
+message:message,
+model:aiModel.value
+})
+});
+
+if(!response.ok){
+throw new Error("سرور پاسخ‌گو نیست. اتصال API هنوز راه‌اندازی نشده یا مشکلی دارد.");
+}
+
+const data=await response.json();
+waiting.remove();
+const answer=data.reply||data.text||data.response||"پاسخی از سرور دریافت نشد.";
+addKomarMessage(answer,"bot");
+
+}catch(error){
+waiting.remove();
+addKomarMessage("فعلاً اتصال KOMAR AI برقرار نشد. ابتدا سرور امن API را در آدرس /api/chat راه‌اندازی کن. جزئیات: "+error.message,"error");
+}finally{
+aiSend.disabled=false;
+aiSend.textContent="ارسال";
+aiInput.focus();
+}
+});
+
+aiInput.addEventListener("keydown",(event)=>{
+if(event.key==="Enter"&&!event.shiftKey){
+event.preventDefault();
+aiForm.requestSubmit();
+}
+});
+</script>
 </body>
 </html>
